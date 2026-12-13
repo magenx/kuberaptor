@@ -1,5 +1,17 @@
 # Changelog
 
+## [1.4.2-rc](https://github.com/magenx/kuberaptor/compare/v1.4.1...v1.4.2-rc) (2026-12-13)
+
+
+### 🚦 Maintenance
+
+* **deps:** bump actions/setup-go from 7.0.0 to 7.1.0 ([#284](https://github.com/magenx/kuberaptor/issues/284)) ([b8cd04f](https://github.com/magenx/kuberaptor/commit/b8cd04f01d9c5c5610456fadfc4a98080bb87331))
+* **deps:** bump github.com/hetznercloud/hcloud-go/v2 ([377723d](https://github.com/magenx/kuberaptor/commit/377723d3c476b6fd858b01e4bd20620dda9cab3c))
+* **deps:** bump github.com/hetznercloud/hcloud-go/v2 from 2.53.0 to 2.54.0 ([#287](https://github.com/magenx/kuberaptor/issues/287)) ([377723d](https://github.com/magenx/kuberaptor/commit/377723d3c476b6fd858b01e4bd20620dda9cab3c))
+* **deps:** bump golang.org/x/crypto from 0.59.0 to 0.61.0 ([#288](https://github.com/magenx/kuberaptor/issues/288)) ([1ecf950](https://github.com/magenx/kuberaptor/commit/1ecf950abfc5384d4a98e49500bf3c9ce59fda98))
+* **deps:** bump google/osv-scanner-action/.github/workflows/osv-scanner-reusable.yml ([7fc2008](https://github.com/magenx/kuberaptor/commit/7fc20083424b2820279fc65c3b372f5f3340d6d7))
+* **deps:** bump google/osv-scanner-action/.github/workflows/osv-scanner-reusable.yml from 9a96bc4d2b09685b6142bcfe25a3dc17cb2d7347 to d3c1414ded37de590f207572e37a7d180f1d0ef7 ([#283](https://github.com/magenx/kuberaptor/issues/283)) ([7fc2008](https://github.com/magenx/kuberaptor/commit/7fc20083424b2820279fc65c3b372f5f3340d6d7))
+
 ## [1.4.1](https://github.com/magenx/kuberaptor/compare/v1.4.0...v1.4.1) (2026-11-13)
 
 
