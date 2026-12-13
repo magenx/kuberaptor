@@ -3,7 +3,7 @@ module github.com/magenx/kuberaptor
 go 1.26.10
 
 require (
-	github.com/hetznercloud/hcloud-go/v2 v2.53.0
+	github.com/hetznercloud/hcloud-go/v2 v2.54.0
 	github.com/spf13/cobra v1.10.2
 	golang.org/x/crypto v0.61.0
 	gopkg.in/yaml.v3 v3.0.1
